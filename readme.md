@@ -20,6 +20,9 @@
 
 ## Grafo de fluxo
 
+<img width="362" height="445" alt="image" src="https://github.com/user-attachments/assets/56bf6538-7cfd-472a-9445-1b7bf540c612" />
+
+
 (1) Início  
      |  
 (2) Montagem do SQL  
@@ -64,4 +67,5 @@ M = 3
 
 3. Erro durante execução  
    1 → 2 → 3 → 4(erro) → return false
+
 
